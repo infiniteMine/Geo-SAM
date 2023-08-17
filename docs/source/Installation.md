@@ -21,7 +21,7 @@ pip3 install torchgeo
 pip3 install segment-anything
 ```
 
-Our encoder tool now supports using CUDA GPU to accelerate the encoding process. If your PC has dedicated CUDA GPUs, you can install the CUDA library first and then install the gpu-version pytorch using the following command (using CUDA version 11.7 as an example):
+`Geo-SAM Encoder Tool` now supports using CUDA GPU to accelerate the encoding process. If your PC has dedicated CUDA GPUs, you can install the CUDA library first and then install the gpu-version pytorch using the following command (using CUDA version 11.7 as an example):
 
 ```bash
 pip3 install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu117 
@@ -65,11 +65,12 @@ sudo apt-get install python3-pip
 
 For Linux users, if your computer got available CUDA GPUs and with CUDA library installed, the above commands should have helped you install the gpu-version pytorch. You can reach [pytorch official website](https://pytorch.org/get-started/locally/) for more information.
 
-## Install the Geo SAM Plugin
+## Install the Geo-SAM Plugin
 
 ### Download the Plugin
 
-Download the [plugin zip file](https://github.com/coolzhao/Geo-SAM/releases/latest), unzip it, and rename the folder as `Geo-SAM` (be aware of undesired nested folders after unzipping).
+Download the `stable version`: [plugin zip file](https://github.com/coolzhao/Geo-SAM/releases/tag/v1.1.1), or the `dev version` (more features and capabilities, but not rigorous tested): [plugin zip file](https://github.com/coolzhao/Geo-SAM/releases/tag/v1.2.1-dev), unzip it, and rename the folder as `Geo-SAM` (be aware of undesired nested folders after unzipping).
+
 
 ### Locate the QGIS Plugin folder
 
@@ -97,29 +98,29 @@ Below are some general paths of the plugin folder for your reference.
 ~/.local/share/QGIS/QGIS3/profiles/default/python/plugins
 ```
 
-### Activate the Geo SAM Plugin
+### Activate the Geo-SAM Plugin
 
 After restarting QGIS, go to the menu `Plugins` > `Manage and Install Plugins`, and under `Installed`, you may find the `Geo SAM` plugin; check it to activate the plugin.
 
 
 ```{image} img/Active_geo_sam.png
 :alt: Plugin menu
-:width: 600px
+:width: 90%
 :align: center
 ```
 
-After activating the Geo SAM plugin, you may find the Geo SAM tools under the `Plugins` menu,
+After activating the Geo-SAM plugin, you may find the Geo SAM tools under the `Plugins` menu,
 
 ```{image} img/Plugin_menu_geo_sam.png
 :alt: Plugin menu
-:width: 350px
+:width: 60%
 :align: center
 ```
 
-You may also find a new toolbar, including two icons.
+You may also find a new toolbar, including three icons.
 
 ```{image} img/Toolbar_geo_sam.png
 :alt: Plugin toolbar
-:width: 200px
+:width: 33%
 :align: center
 ```
